@@ -5,14 +5,14 @@ The Profile Flair allows the addition of custom auto-assignment triggers. All it
 To use a trigger, inject the `@stevotvr.flair.operator.trigger` service and make a call to the `dispatch($user_id, $trigger_name, $trigger_value)` method at an appropriate place.
 
 ```php
-	/**
-	 * Dispatch a trigger for a user.
-	 *
-	 * @param int    $user_id       The user ID
-	 * @param string $trigger_name  The trigger name
-	 * @param int    $trigger_value The trigger value
-	 */
-	public function dispatch($user_id, $trigger_name, $trigger_value);
+/**
+ * Dispatch a trigger for a user.
+ *
+ * @param int    $user_id       The user ID
+ * @param string $trigger_name  The trigger name
+ * @param int    $trigger_value The trigger value
+ */
+public function dispatch($user_id, $trigger_name, $trigger_value);
 ```
 
 The sample below demonstrates how to add a custom trigger named `test_trigger`.
